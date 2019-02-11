@@ -1,5 +1,4 @@
 # Installs
-***
 ## Servers
 ***
 * [[Custom Install]]
