@@ -1,1 +1,1 @@
-Welcome to the wikable things of Kreezcraft.
+Welcome to new home of Kreezcraft.com
